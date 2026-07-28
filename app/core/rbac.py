@@ -1,0 +1,16 @@
+from app.models.enums import Role
+
+REFERRAL_CREATOR_ROLES = [Role.MEDICAL_OFFICER, Role.ANM_ASHA]
+RECEIVING_ROLES = [Role.SPECIALIST, Role.MEDICAL_SUPERINTENDENT]
+DISTRICT_ROLES = [Role.DISTRICT_HEALTH_OFFICER, Role.DISTRICT_ADMIN]
+STATE_ROLES = [Role.STATE_ADMIN]
+
+TIER_ORDER = {
+    "SC": 1,
+    "PHC": 2,
+    "CHC": 3,
+    "SDH": 4,
+    "DH": 5,
+    "MH": 6,
+}
+
